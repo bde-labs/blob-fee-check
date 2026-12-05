@@ -1,0 +1,2 @@
+{
+"blobSchedule":{"bpo1":{"baseFeeUpdateFraction":8346193,"max":15,"target":10},"bpo2":{"baseFeeUpdateFraction":11684671,"max":21,"target":14},"cancun":{"baseFeeUpdateFraction":3338477,"max":6,"target":3},"prague":{"baseFeeUpdateFraction":5007716,"max":9,"target":6}},"forks":{"bpo1":1765290071,"bpo2":1767747671,"cancun":1710338135,"osaka":1764798551,"prague":1746612311},"policy":{"missing_schedule_entry":"inherit"},"reserve_price_from":"osaka"}

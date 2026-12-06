@@ -1,0 +1,16 @@
+[
+{"base_fee_per_gas":1000000000,"blob_gas_used":393216,"excess_blob_gas":100000000,"gas_limit":60000000,"gas_used":31000000,"number":1000,"stated_blob_base_fee":10203769476395,"timestamp":1746612287},
+{"base_fee_per_gas":1004166666,"blob_gas_used":524288,"excess_blob_gas":100000000,"gas_limit":60000000,"gas_used":28000000,"number":1001,"stated_blob_base_fee":10203769476395,"timestamp":1746612299},
+{"base_fee_per_gas":995798611,"blob_gas_used":786432,"excess_blob_gas":99737856,"gas_limit":60000000,"gas_used":60000000,"number":1002,"stated_blob_base_fee":446448914,"timestamp":1746612311},
+{"base_fee_per_gas":1120273437,"blob_gas_used":1179648,"excess_blob_gas":99737856,"gas_limit":60000000,"gas_used":0,"number":1003,"stated_blob_base_fee":446448914,"timestamp":1746612323},
+{"base_fee_per_gas":980239258,"blob_gas_used":786432,"excess_blob_gas":100131072,"gas_limit":60000000,"gas_used":30000000,"number":1004,"stated_blob_base_fee":482918066,"timestamp":1764798539},
+{"base_fee_per_gas":980239258,"blob_gas_used":1179648,"excess_blob_gas":100131072,"gas_limit":60000000,"gas_used":45000000,"number":1005,"stated_blob_base_fee":482918066,"timestamp":1764798551},
+{"base_fee_per_gas":1041504211,"blob_gas_used":393216,"excess_blob_gas":100524288,"gas_limit":60000000,"gas_used":12000000,"number":1006,"stated_blob_base_fee":522366281,"timestamp":1764798563},
+{"base_fee_per_gas":963391396,"blob_gas_used":1179648,"excess_blob_gas":100131072,"gas_limit":60000000,"gas_used":30000000,"number":1007,"stated_blob_base_fee":482918066,"timestamp":1765290059},
+{"base_fee_per_gas":963391396,"blob_gas_used":1966080,"excess_blob_gas":100524288,"gas_limit":60000000,"gas_used":60000000,"number":1008,"stated_blob_base_fee":170131,"timestamp":1765290071},
+{"base_fee_per_gas":1083815320,"blob_gas_used":1310720,"excess_blob_gas":101179648,"gas_limit":60000000,"gas_used":30000000,"number":1009,"stated_blob_base_fee":184029,"timestamp":1765290083},
+{"base_fee_per_gas":1083815320,"blob_gas_used":1835008,"excess_blob_gas":101616554,"gas_limit":60000000,"gas_used":20000000,"number":1010,"stated_blob_base_fee":193919,"timestamp":1767747659},
+{"base_fee_per_gas":1038656349,"blob_gas_used":2752512,"excess_blob_gas":102228223,"gas_limit":60000000,"gas_used":31000000,"number":1011,"stated_blob_base_fee":6303,"timestamp":1767747671},
+{"base_fee_per_gas":1042984083,"blob_gas_used":1835008,"excess_blob_gas":103145727,"gas_limit":60000000,"gas_used":15000000,"number":1012,"stated_blob_base_fee":6818,"timestamp":1767747683},
+{"base_fee_per_gas":977797578,"blob_gas_used":2097152,"excess_blob_gas":103757396,"gas_limit":60000000,"gas_used":40000000,"number":1013,"stated_blob_base_fee":7185,"timestamp":1767747695}
+]
